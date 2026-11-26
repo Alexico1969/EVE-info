@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "guristas-watch-site-npc-site-reference-list",
+    "title": "Guristas Watch site + NPC site reference list",
+    "category": "combat-sites",
+    "tags": [
+      "guristas",
+      "signatures",
+      "drake",
+      "battlecruiser",
+      "reference"
+    ],
+    "summary": "Ship for a Guristas Watch signature (max T2 BC, Drake suggested); list of best sites for NPC/site info (EVE Uni, Daopa, Anoik.is, EVE Ref)",
+    "body": "## Key points\n- Guristas Watch is a combat signature with a **ship-size restriction** (T2 battlecruiser maximum, per the chat).\n- A **Drake** was the suggestion: big passive shield tank and kinetic missiles, which suit Guristas.\n- Guristas NPCs mostly deal **kinetic and thermal** damage and are weakest to kinetic and thermal.\n\n## Where to look up any NPC site\n- **EVE University wiki**: site walkthroughs, spawns and triggers\n- **Anoik.is**: wormhole sites and Sleeper spawns\n- **EVE Ref**: item and NPC data straight from the game files",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/8f9febd7-d5b7-4842-a9af-dcab1400cbee"
+      },
+      {
+        "label": "EVE University wiki",
+        "url": "https://wiki.eveuniversity.org/"
+      },
+      {
+        "label": "Anoik.is",
+        "url": "https://anoik.is/"
+      },
+      {
+        "label": "EVE Ref",
+        "url": "https://everef.net/"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-26",
+    "updated": "2026-11-26"
+  },
+  {
+    "id": "needlejack-filaments-wormhole-ore-sites",
+    "title": "Needlejack filaments + wormhole ore sites",
+    "category": "exploration-travel",
+    "tags": [
+      "filaments",
+      "needlejack",
+      "wormholes",
+      "ore sites",
+      "null-sec"
+    ],
+    "summary": "How Noise/Signal filaments work; ranking of wormhole ore sites (Isolated Core vs Frontier vs Perimeter)",
+    "body": "## Needlejack filaments\n- One-way trips into null-sec for you and nearby fleet members (the pilot count depends on the filament).\n- **Noise** and **Signal** variants pick destinations differently. The details are in the linked chat.\n- You can't choose the exact system, so bring probes or a way home.\n\n## Wormhole ore sites (rough ranking)\n- **Core** deposits usually hold the most valuable ores. **Isolated Core** came out on top in the chat.\n- **Frontier** deposits are middling, and **Perimeter** deposits have the cheapest ores.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/c1f3b731-b1bf-4c5b-ab3f-ce6dfa8abb2d"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-26",
+    "updated": "2026-11-26"
+  },
+  {
+    "id": "initiator-structures-bastion-gate-timer-drones-vs-warp-bubble",
+    "title": "Initiator structures, bastion gate timer, drones vs warp bubble",
+    "category": "pvp-mechanics",
+    "tags": [
+      "marauder",
+      "bastion",
+      "timers",
+      "warp bubble",
+      "drones",
+      "structures"
+    ],
+    "summary": "Unknown Comms/Logistics/Engineering Initiators; Marauder bastion + weapons timer before jumping; best drones to kill a mobile warp disruptor",
+    "body": "## Key points\n- **Initiators** (Unknown Comms / Logistics / Engineering) are the structures discussed in the chat.\n- **Bastion**: while it's active, a Marauder can't move, warp or jump, and can't receive remote repairs. Turn it off and let the cycle end before you try to leave.\n- **Weapons timer**: after you shoot, a short timer stops you jumping through gates and docking.\n- **Mobile warp disruptors (bubbles)** can be shot. Drones that do high damage kill them fastest. The chat compares which drones are best.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/90f668be-0766-480b-a768-5f32c8074a07"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-25",
+    "updated": "2026-11-25"
+  },
+  {
+    "id": "stereo-collapse-signal-disposal",
+    "title": "Stereo-Collapse Signal disposal",
+    "category": "market-trading",
+    "tags": [
+      "minmatar",
+      "military campaigns",
+      "loot",
+      "selling"
+    ],
+    "summary": "Sell vs turn in for Minmatar campaign (Amo item trader); finding Military Campaigns UI",
+    "body": "## Key points\n- Choice: **sell** it on the market, or **turn it in** for the Minmatar campaign at the Amo item trader.\n- The campaign is found in the **Military Campaigns** window (see the chat for where that is).\n- Compare the market price to the campaign reward before deciding.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/e438153e-2ae4-4db2-a459-61be84dd1583"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-23",
+    "updated": "2026-11-23"
+  },
+  {
+    "id": "tengu-cloaky-probe-hunter-fit",
+    "title": "Tengu cloaky probe hunter fit",
+    "category": "ship-fits",
+    "tags": [
+      "tengu",
+      "t3 cruiser",
+      "covert ops",
+      "probing",
+      "hunter"
+    ],
+    "summary": "Covert subsystem Tengu with Expanded Probe Launcher; skill gap ~5-7 weeks; fit review from screenshot",
+    "body": "## Key points\n- Uses the **Covert Reconfiguration** defensive subsystem so the Tengu can fit a covert ops cloak and warp cloaked.\n- **Expanded Probe Launcher** fires combat probes as well as core probes, so it can hunt ships as well as sites.\n- The skill gap was about **5–7 weeks** at the time of the chat.\n- Fit text: paste it below in a code block so the Copy button works.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/ab20cd46-f265-4405-a618-41c856f92251"
+      },
+      {
+        "label": "Project doc",
+        "url": "claude/tengu-cloaky-hunter-fit-2026-11-23.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-23",
+    "updated": "2026-11-23"
+  },
+  {
+    "id": "mercoxit-site-requirements-null-sec-income-options",
+    "title": "Mercoxit site requirements + null-sec income options",
+    "category": "mining",
+    "tags": [
+      "mercoxit",
+      "deep core mining",
+      "null-sec",
+      "gas",
+      "prospect"
+    ],
+    "summary": "Skills/modules to mine Mercoxit; null-sec ore values; alternatives like wormhole gas in the Prospect",
+    "body": "## To mine Mercoxit\n- **Deep Core Mining** skill\n- A **Deep Core** mining module (Deep Core Strip Miner on barges and exhumers, or the Modulated Deep Core versions)\n- **Mercoxit mining crystals** for better yield\n- Deep Core Mining also lowers the chance of damaging gas clouds while mining Mercoxit.\n\n## Alternatives\n- Null-sec ore values are compared in the chat.\n- Wormhole gas with a **Prospect** came up as an alternative income.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/842867bc-743e-4d74-b46b-af584b9a10dc"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-23",
+    "updated": "2026-11-23"
+  },
+  {
+    "id": "abyssal-artifact-recovery-homefront-site",
+    "title": "Abyssal Artifact Recovery (Homefront site)",
+    "category": "combat-sites",
+    "tags": [
+      "homefront",
+      "group content",
+      "mining",
+      "abyssal"
+    ],
+    "summary": "5-pilot mining site mechanics, payouts, allowed ships; how to get out when stuck solo",
+    "body": "## Key points\n- A Homefront operations site built for **5 pilots** that mixes mining with combat.\n- Payouts, allowed ships and the way out when stuck solo are covered in the linked chat.\n- Check the site's ship restrictions before warping in.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/c64e3f77-f2ba-4ba6-9b4d-6e28ae4d252e"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-22",
+    "updated": "2026-11-22"
+  },
+  {
+    "id": "onnamon-trading-opportunity",
+    "title": "Onnamon trading (Jita → Onnamon)",
+    "category": "market-trading",
+    "tags": [
+      "trading",
+      "hauling",
+      "onnamon",
+      "jita"
+    ],
+    "summary": "Hauling goods from Jita to Onnamon for profit",
+    "body": "## Key points\n- Trade idea: buy in **Jita**, haul to **Onnamon**, sell for a markup.\n- Check that the route is high-sec, the item volume against your hauler's cargo, and how fast it sells in Onnamon.\n- Include broker fees and sales tax (they depend on your skills and standings) in the margin.\n- The actual numbers are in the trade doc and the trade run ledger.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/67fc4e41-0e93-8732-9591-52470b687308"
+      },
+      {
+        "label": "Project doc",
+        "url": "claude/jita-to-onnamon-trade-2026-10-29.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-29",
+    "updated": "2026-11-22"
+  },
+  {
+    "id": "pacifier-design-sheet-image-edit",
+    "title": "Pacifier design-sheet image edit",
+    "category": "cosmetics-media",
+    "tags": [
+      "pacifier",
+      "concord",
+      "image"
+    ],
+    "summary": "Updating a Pacifier ship design sheet with real wiki stats and new header text",
+    "body": "",
+    "status": "stub",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/9c1cba3b-fefd-405e-ab7e-0a3ce05a1e3a"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-20",
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "carmine-chrome-ship-personalization",
+    "title": "Carmine Chrome ship personalization",
+    "category": "cosmetics-media",
+    "tags": [
+      "skins",
+      "nanocoating",
+      "personalization"
+    ],
+    "summary": "Applying a nanocoating via the Studio tab; sequencing SKIN licenses",
+    "body": "## Key points\n- Apply **Carmine Chrome** as a **nanocoating** from the **Studio** tab of ship personalization.\n- The chat also covers which order to apply SKIN licenses in.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/73d43eb9-0365-41f9-8626-8d3c36a025d5"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-19",
+    "updated": "2026-11-19"
+  },
+  {
+    "id": "wormhole-gas-site-value",
+    "title": "Wormhole gas site value",
+    "category": "gas",
+    "tags": [
+      "gas",
+      "wormholes",
+      "sleepers",
+      "ninja huffing",
+      "caracal",
+      "gnosis"
+    ],
+    "summary": "Minor Perimeter Reservoir (~130M ISK); ninja huffing; Caracal/Gnosis to clear Sleepers",
+    "body": "## Key points\n- **Minor Perimeter Reservoir**: about **130M ISK** of gas at the time of the chat.\n- **Ninja huffing**: harvest and leave before the Sleepers warp in.\n- To clear the Sleepers instead, a **Caracal** or **Gnosis** was suggested.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/48b7cde1-40ec-446e-b722-1e35b177ec8b"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-18",
+    "updated": "2026-11-18"
+  },
+  {
+    "id": "brimful-sylvite-and-bitumens-value",
+    "title": "Brimful Sylvite & Bitumens value",
+    "category": "mining",
+    "tags": [
+      "moon ore",
+      "sylvite",
+      "bitumens",
+      "compression",
+      "ubiquitous"
+    ],
+    "summary": "Moon ore ISK/m3 vs Polycrase X-Grade; compress before selling",
+    "body": "## Key points\n- **Sylvite** and **Bitumens** are *Ubiquitous* (R4) moon ores. They're common and not worth much.\n- **Brimful** variants yield about +15%. **Glistening** variants yield more.\n- Compare them on **ISK per m³** against regular ores (e.g. Polycrase X-Grade).\n- **Compress before selling or hauling.** Compressed ore is much smaller and often sells better.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/134d0cfb-28c2-4c5b-bd50-69736356511d"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-17",
+    "updated": "2026-11-17"
+  },
+  {
+    "id": "heavy-missile-ranges-thermoelectric-flux-log",
+    "title": "Heavy missile ranges + Thermoelectric Flux Log",
+    "category": "ships-weapons",
+    "tags": [
+      "heavy missiles",
+      "missiles",
+      "ammo",
+      "loot"
+    ],
+    "summary": "Longest-range heavy missiles, faction missile names; value of Thermoelectric Flux Logs",
+    "body": "## Key points\n- **T2 heavy missiles**: **Fury** (more damage, worse application) and **Precision** (better against small, fast targets).\n- **Faction heavy missiles** (e.g. Caldari Navy, Dread Guristas) have the same range as T1 and more damage.\n- Range comes from missile velocity × flight time. Missile skills and rigs extend it.\n- **Thermoelectric Flux Log**: the chat covers what it's worth. Check the current market price.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/4cd2df40-a452-46c2-806b-1f7764f370e9"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-16",
+    "updated": "2026-11-16"
+  },
+  {
+    "id": "caldari-standing-agents-near-onnamon",
+    "title": "Caldari standing agents near Onnamon",
+    "category": "standings-missions",
+    "tags": [
+      "standings",
+      "caldari",
+      "agents",
+      "faction warfare",
+      "sisters of eve"
+    ],
+    "summary": "Data center tag agents; base vs effective standing; storyline/Sisters arc for faction standing; FW enlistment",
+    "body": "## Key points\n- **Data center tag agents** turn in tags for standing.\n- **Base vs effective standing**: effective standing includes your social skills (Connections, Diplomacy). Agents check effective standing.\n- **Epic arcs** (e.g. the Sisters of EVE arc) give a big boost to a faction's standing.\n- **Faction Warfare** enlistment is another, faster but riskier, route.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/700b6efa-c5d8-495c-887d-e81f8a503abb"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-15",
+    "updated": "2026-11-15"
+  },
+  {
+    "id": "crystals-for-bitumens",
+    "title": "Crystals for Bitumens",
+    "category": "mining",
+    "tags": [
+      "moon ore",
+      "crystals",
+      "hulk",
+      "bitumens",
+      "ubiquitous"
+    ],
+    "summary": "Ubiquitous moon crystals; Modulated Strip Miner II needed on the Hulk; Type A vs B vs C",
+    "body": "## Key points\n- Use **Ubiquitous Moon Ore Mining Crystals** for Bitumens.\n- You need **Modulated Strip Miner II** (or another crystal-capable module) on the Hulk. T1 strip miners can't load crystals.\n- **Type A / B / C**: A gives the lowest yield but the least waste. B and C give more yield but waste more ore and wear out faster.\n- Pick A for reliability and B or C for raw yield.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/a9494545-4d2b-456b-9489-612abee1e957"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-14",
+    "updated": "2026-11-14"
+  },
+  {
+    "id": "breacher-pod-launcher",
+    "title": "Breacher Pod Launcher",
+    "category": "ships-weapons",
+    "tags": [
+      "deathless",
+      "breacher pods",
+      "zarzakh",
+      "damage over time"
+    ],
+    "summary": "Deathless DoT weapon mechanics, skills (Zarzakh), blueprint materials",
+    "body": "## Key points\n- The Deathless weapon system: **Breacher Pods** do damage over time based on a percentage of the target's hull.\n- Skills and the Deathless ships are tied to **Zarzakh**.\n- Blueprint materials are listed in the chat.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/d9411bf2-70f5-4809-8cd5-7d190d207d79"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-14",
+    "updated": "2026-11-14"
+  },
+  {
+    "id": "noctis-salvager-fit",
+    "title": "Noctis salvager fit",
+    "category": "ship-fits",
+    "tags": [
+      "noctis",
+      "salvage",
+      "tractor beam",
+      "ore"
+    ],
+    "summary": "Converted fit to in-game import format; empty low slot flagged",
+    "body": "## Key points\n- ORE salvage ship with bonuses to **salvagers** and **tractor beams**.\n- The fit was converted to EVE's import format, which goes in a code block so you can copy it.\n- **An empty low slot was flagged.** Fill it, for example with a cargo or warp-speed module.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/2a4ea6bc-c2cb-41a7-9c95-b83913316728"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-13",
+    "updated": "2026-11-13"
+  },
+  {
+    "id": "smartbomb-shuttle-ship",
+    "title": "Smartbomb shuttle ship",
+    "category": "ship-fits",
+    "tags": [
+      "smartbomb"
+    ],
+    "summary": "",
+    "body": "",
+    "status": "stub",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/949c69d4-8c54-8133-a54a-4104d60e6f79"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-12",
+    "updated": "2026-11-12"
+  },
+  {
+    "id": "best-ore-to-mine",
+    "title": "Best ore / asteroid to mine",
+    "category": "mining",
+    "tags": [
+      "ore",
+      "isk per hour",
+      "arkonor",
+      "bistot",
+      "veldspar"
+    ],
+    "summary": "How to choose what to mine: ISK per m³, location and risk",
+    "body": "## How to choose\n- Compare on **ISK per m³ (compressed)** × your **m³ per hour**. Prices change, so use live Jita prices.\n- **High-sec**: Veldspar, Scordite, Pyroxeres, Plagioclase are safe but low value.\n- **Low- and null-sec**: Arkonor, Bistot, Crokite and Mercoxit are worth the most, but riskier.\n- **Moon ore** and **wormhole ore sites** can beat both, depending on rarity.\n- Variants such as *Concentrated*, *Dense* or *Stable* give a few percent more yield than the base ore.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/97aec8cc-c6e9-8b1c-b65b-2ca89abdf97a"
+      },
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/7dd75f7d-f89e-812c-922b-a5b9f8ddf72f"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-17",
+    "updated": "2026-11-11"
+  },
+  {
+    "id": "wormhole-type-question",
+    "title": "Wormhole type question",
+    "category": "exploration-travel",
+    "tags": [
+      "wormholes",
+      "k162",
+      "statics",
+      "anoik"
+    ],
+    "summary": "How to read wormhole types and what they lead to",
+    "body": "## Key points\n- Each wormhole has a **type code** (e.g. \"B274\"). The code says which class of space it leads to, its lifetime and mass limits.\n- **K162** is always the *exit* side of a hole opened from elsewhere. Show Info only tells you the rough destination.\n- Each wormhole system has fixed **statics**: holes that always respawn to the same class.\n- Look up any code or system on **Anoik.is**.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/3446c276-0744-80ee-835b-af6c6b974d31"
+      },
+      {
+        "label": "Anoik.is",
+        "url": "https://anoik.is/"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-11",
+    "updated": "2026-11-11"
+  },
+  {
+    "id": "eve-location-sharing",
+    "title": "EVE location sharing",
+    "category": "tools-apps",
+    "tags": [
+      "bookmarks",
+      "fleet",
+      "sharing"
+    ],
+    "summary": "Sharing where you are with friends or corp",
+    "body": "## Key points\n- **Fleet** shows members' locations and lets them warp to each other.\n- **Shared bookmark folders**: put a bookmark in a folder your corp or friends can see.\n- Drag a system or bookmark into chat to share a clickable link.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/1a7dfb45-805e-8dd8-8249-7fd4561d9f1e"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-11",
+    "updated": "2026-11-11"
+  },
+  {
+    "id": "polycrase-x-grade-market-research",
+    "title": "Polycrase X-Grade market research",
+    "category": "mining",
+    "tags": [
+      "polycrase",
+      "ore",
+      "market",
+      "prices"
+    ],
+    "summary": "",
+    "body": "## Key points\n- Market research on **Polycrase X-Grade**: price, volume and where it sells.\n- Compare its ISK per m³ with moon ores such as Sylvite and Bitumens.\n- The numbers are in the chat and project doc. Re-check prices before you act on them.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/e93e3ab5-dfa2-8632-a18d-3e323e0bded9"
+      },
+      {
+        "label": "Project doc",
+        "url": "claude/polycrase-x-grade-research-2026-11-10.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-10",
+    "updated": "2026-11-11"
+  },
+  {
+    "id": "orca-compression-for-ice",
+    "title": "Orca compression for ice",
+    "category": "mining",
+    "tags": [
+      "orca",
+      "compression",
+      "ice",
+      "industrial core"
+    ],
+    "summary": "Compressing ice on the spot with an Orca",
+    "body": "## Key points\n- The **Orca** can fit an **ice compressor** and compress ice in space, so it doesn't have to be hauled raw.\n- Compression needs the **Industrial Core** to be active.\n- Compressed ice is much smaller, which makes hauling and market logistics easier.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/91e133d3-9e0d-8c0d-b1f2-59c811e60282"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-10",
+    "updated": "2026-11-10"
+  },
+  {
+    "id": "gas-sites-evaluation",
+    "title": "Gas sites evaluation",
+    "category": "gas",
+    "tags": [
+      "gas",
+      "cosmic signatures",
+      "value"
+    ],
+    "summary": "Is this gas site worth huffing?",
+    "body": "## How to judge a gas site\n- What gas it holds (**Fullerites** in wormholes, **Mykoserocin** and **Cytoserocin** in k-space) and the current price per unit.\n- Total units × price, against how long it takes with your harvesters.\n- Risk: Sleepers or NPCs, and how visible the site is to other players.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/321a2891-6fb6-8f98-b4ab-692c27074130"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-10",
+    "updated": "2026-11-10"
+  },
+  {
+    "id": "small-hezorime-deposit-value",
+    "title": "Small Hezorime Deposit value",
+    "category": "mining",
+    "tags": [
+      "hezorime",
+      "ore",
+      "null-sec"
+    ],
+    "summary": "Value of a Small Hezorime Deposit",
+    "body": "## Key points\n- **Hezorime** is one of the newer null-sec ores.\n- Value depends on its mineral mix and the current Jita price. Compare ISK per m³ before mining.\n- \"Small\" deposits run out quickly, so they're good for a quick top-up rather than a long session.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/f23c6720-ac99-8356-8391-d0220b885481"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-08",
+    "updated": "2026-11-08"
+  },
+  {
+    "id": "veldspar-comparison",
+    "title": "Veldspar comparison",
+    "category": "mining",
+    "tags": [
+      "veldspar",
+      "high-sec",
+      "tritanium",
+      "ore"
+    ],
+    "summary": "Veldspar variants compared",
+    "body": "## Key points\n- **Veldspar** refines into **Tritanium**. It's the most common high-sec ore.\n- Variants (*Concentrated*, *Dense*, *Stable*) yield more per unit than plain Veldspar.\n- Low ISK per m³, but plentiful and safe.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/50bd0e17-14c9-8e82-b76f-6ec558ad6ad4"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-07",
+    "updated": "2026-11-07"
+  },
+  {
+    "id": "eve-mining-guide",
+    "title": "EVE mining guide",
+    "category": "mining",
+    "tags": [
+      "mining",
+      "guide",
+      "barges",
+      "exhumers",
+      "venture"
+    ],
+    "summary": "Overview of mining: ships, ores, skills and where to sell",
+    "body": "## Ship ladder\n- **Venture** (frigate) → **Procurer / Retriever / Covetor** (barges) → **Skiff / Mackinaw / Hulk** (exhumers)\n- Roles: Procurer and Skiff for tank, Retriever and Mackinaw for ore hold, Covetor and Hulk for yield.\n- **Orca** and **Porpoise** for boosts and compression.\n\n## Core skills\n- Mining, Astrogeology, Mining Barge, Exhumers, Mining Upgrades, Reprocessing (if you refine)\n\n## Selling\n- Compress, then sell in Jita, or reprocess and sell the minerals. Compare both.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/b0b6048e-9e95-86b2-aa28-e199ba57b834"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-07",
+    "updated": "2026-11-07"
+  },
+  {
+    "id": "eve-universe-activity-tools",
+    "title": "EVE universe activity tools",
+    "category": "tools-apps",
+    "tags": [
+      "dotlan",
+      "zkillboard",
+      "maps",
+      "intel"
+    ],
+    "summary": "Sites for seeing activity across New Eden",
+    "body": "## Key points\n- **DOTLAN EveMaps**: jumps, kills and NPC kills per system, plus sovereignty maps.\n- **zKillboard**: kill history by system, player or corp. Good for checking whether an area is dangerous.\n- The in-game **star map** can also show recent activity by system.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/808230ec-b252-8d9f-bab5-06e688c4f699"
+      },
+      {
+        "label": "DOTLAN EveMaps",
+        "url": "https://evemaps.dotlan.net/"
+      },
+      {
+        "label": "zKillboard",
+        "url": "https://zkillboard.com/"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-07",
+    "updated": "2026-11-07"
+  },
+  {
+    "id": "prospect-for-gneiss-harvesting",
+    "title": "Prospect for Gneiss harvesting",
+    "category": "ship-fits",
+    "tags": [
+      "prospect",
+      "expedition frigate",
+      "gneiss",
+      "covert ops",
+      "mining"
+    ],
+    "summary": "Prospect fit for mining Gneiss, with a covert ops cloak",
+    "body": "## Key points\n- The **Prospect** is ORE's expedition frigate. It can fit a covert ops cloak, so it can move around null-sec or wormholes unseen.\n- Its ore hold also takes gas, so the same hull works for gas huffing.\n- **Gneiss** is a low- and null-sec ore. Check the current price against other ore before committing.\n- The full fit is in the project doc linked under Sources.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/954a0c4a-24d6-80a9-9750-8edcbe03f108"
+      },
+      {
+        "label": "Project doc",
+        "url": "claude/prospect-gneiss-fit-2026-11-01.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-01",
+    "updated": "2026-11-02"
+  },
+  {
+    "id": "eve-time-app-timer-deletion-bug",
+    "title": "EVE-time app: timer deletion bug",
+    "category": "tools-apps",
+    "tags": [
+      "eve-time",
+      "bug",
+      "timers"
+    ],
+    "summary": "Timers getting deleted in the EVE-time app",
+    "body": "",
+    "status": "stub",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/f68f559d-b219-8320-b107-e0e6d851289d"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-02",
+    "updated": "2026-11-02"
+  },
+  {
+    "id": "arkonor-mining-ship",
+    "title": "Arkonor mining ship",
+    "category": "mining",
+    "tags": [
+      "arkonor",
+      "null-sec",
+      "exhumer",
+      "hulk",
+      "skiff"
+    ],
+    "summary": "Which ship to use for mining Arkonor",
+    "body": "## Key points\n- **Arkonor** is a high-value null-sec and wormhole ore.\n- **Hulk** for maximum yield with protection around you, **Skiff** for solo or risky space, and **Mackinaw** for long AFK sessions.\n- Watch local chat and d-scan, because Arkonor belts attract hunters.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/1934f02f-c45e-878d-a30b-fd1cebb3a61b"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-31",
+    "updated": "2026-10-31"
+  },
+  {
+    "id": "gas-hauling-vessels",
+    "title": "Gas hauling vessels",
+    "category": "gas",
+    "tags": [
+      "gas",
+      "hauling",
+      "miasmos",
+      "orca"
+    ],
+    "summary": "Ships for moving harvested gas",
+    "body": "## Key points\n- Gas goes in **ore holds** or general cargo.\n- Options: an ore-hold industrial such as the **Miasmos**, an **Orca** for big loads, or a **blockade runner** to get through dangerous space.\n- Compressing gas reduces its volume.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/4a89475f-3d82-85a9-bca1-28a58b209db0"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-31",
+    "updated": "2026-10-31"
+  },
+  {
+    "id": "bifrost-fit-assessment",
+    "title": "Bifrost fit assessment",
+    "category": "ship-fits",
+    "tags": [
+      "bifrost",
+      "command destroyer",
+      "minmatar",
+      "boosts"
+    ],
+    "summary": "Minmatar command destroyer fit review",
+    "body": "## Key points\n- The **Bifrost** is the Minmatar command destroyer. It can fit **command bursts** and a **Micro Jump Field Generator** that throws nearby ships 100 km.\n- The fit review and the \"frosty\" version are in the chat and doc linked under Sources.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/a63c3bc0-f464-8c5c-9540-9dc555473352"
+      },
+      {
+        "label": "Project doc",
+        "url": "claude/bifrost-frosty-fit-2026-10-30.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-30",
+    "updated": "2026-10-30"
+  },
+  {
+    "id": "mining-implants-and-boosters",
+    "title": "Mining implants and boosters",
+    "category": "skills-training",
+    "tags": [
+      "implants",
+      "mining",
+      "boosts",
+      "michi",
+      "highwall"
+    ],
+    "summary": "Implants and boosts that raise mining yield",
+    "body": "## Key points\n- Implants: **Michi's Excavation Augmentor** and the **Inherent Implants \"Highwall\" Mining** series.\n- Fleet boosts: **Mining Foreman** bursts from a Porpoise, Orca or Rorqual add yield and other bonuses.\n- Implants are lost if your pod dies, so match the cost to the risk.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/38a5cc60-234c-86a6-b49a-c89900044eae"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-29",
+    "updated": "2026-10-29"
+  },
+  {
+    "id": "pith-npc-damage-types",
+    "title": "Pith NPC damage types",
+    "category": "combat-sites",
+    "tags": [
+      "guristas",
+      "damage types",
+      "tank",
+      "pith"
+    ],
+    "summary": "Guristas NPCs: what they deal and what to shoot them with",
+    "body": "## Key points\n- \"Pith\" is the Guristas-branded line of shield modules (Pith shield boosters, hardeners, etc.).\n- **Guristas NPCs deal** mostly kinetic, then thermal. Tank **kinetic** first, thermal second.\n- **Shoot them with** kinetic (best) or thermal. Caldari missiles and hybrids fit naturally.\n\n| Faction | Deals | Weak to |\n|---|---|---|\n| Guristas | Kinetic / Thermal | Kinetic / Thermal |",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/33cb2bed-6d1f-8964-af08-8e066f64338b"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-26",
+    "updated": "2026-10-26"
+  },
+  {
+    "id": "mission-rewards-analysis",
+    "title": "Mission rewards analysis",
+    "category": "standings-missions",
+    "tags": [
+      "missions",
+      "rewards",
+      "isk per hour"
+    ],
+    "summary": "",
+    "body": "",
+    "status": "stub",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/6baa7d56-0237-87f3-ab48-7950a15271f4"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-26",
+    "updated": "2026-10-26"
+  },
+  {
+    "id": "hulk-moon-mining-setup",
+    "title": "Hulk moon mining setup",
+    "category": "ship-fits",
+    "tags": [
+      "hulk",
+      "exhumer",
+      "moon mining",
+      "crystals"
+    ],
+    "summary": "Hulk fit for moon ore with Modulated Strip Miner II and crystals",
+    "body": "## Key points\n- The **Hulk** gives the highest mining yield but is fragile and has a small ore hold.\n- Moon ore needs **Modulated Strip Miner II** (or the Deep Core version) to use **moon ore mining crystals**. T1 strip miners can't take crystals.\n- Pair it with an Orca or a hauler for ore hold capacity.\n- See also: *Crystals for Bitumens*.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/0b62b7c7-1941-8771-ba21-262f2879730d"
+      },
+      {
+        "label": "Project doc",
+        "url": "claude/hulk-moon-fit-2026-10-25.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-25",
+    "updated": "2026-10-25"
+  },
+  {
+    "id": "training-speed-boosters",
+    "title": "Training speed boosters",
+    "category": "skills-training",
+    "tags": [
+      "skills",
+      "implants",
+      "cerebral accelerator",
+      "remap",
+      "omega"
+    ],
+    "summary": "Ways to train skills faster",
+    "body": "## Key points\n- **Omega** trains about twice as fast as Alpha.\n- **Attribute implants** (+1 to +5) raise training speed for the matching attributes.\n- **Cerebral Accelerators** give a temporary boost to all attributes.\n- **Neural remap**: move attribute points towards your plan's primary and secondary attributes.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/c60af728-7acc-8504-be81-25eb22def354"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-24",
+    "updated": "2026-10-24"
+  },
+  {
+    "id": "bomb-deployment-training-progression",
+    "title": "Bomb deployment training progression",
+    "category": "skills-training",
+    "tags": [
+      "stealth bomber",
+      "bombs",
+      "skills",
+      "covert ops"
+    ],
+    "summary": "Training path for stealth bombers and bombs",
+    "body": "## Key points\n- Bombs are launched from **stealth bombers** (Manticore, Hound, Purifier, Nemesis) and need the **Bomb Deployment** skill.\n- **Bombs can't be launched in high-sec.**\n- The training order and times are in the chat.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/bf74abc3-a977-8240-94d6-092f99f1e53a"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-24",
+    "updated": "2026-10-24"
+  },
+  {
+    "id": "t1-strip-miners-on-coherent-asteroids",
+    "title": "T1 strip miners on coherent asteroids",
+    "category": "mining",
+    "tags": [
+      "strip miner",
+      "crystals",
+      "barges"
+    ],
+    "summary": "Whether T1 strip miners work on these asteroids",
+    "body": "## Key points\n- **T1 strip miners** mine any regular ore, but **can't use mining crystals**.\n- To use crystals, train for **Modulated Strip Miner II** (or the Deep Core version).\n- The chat covers the specifics for \"coherent\" asteroids.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/53637d26-8f33-89b9-973a-fd7a8c4de926"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-22",
+    "updated": "2026-10-22"
+  },
+  {
+    "id": "gas-huffing-ships",
+    "title": "Gas huffing ships",
+    "category": "gas",
+    "tags": [
+      "gas",
+      "venture",
+      "prospect",
+      "harvesters"
+    ],
+    "summary": "Ships for harvesting gas: Venture, Prospect and up",
+    "body": "## Key points\n- **Venture**: cheap starter with a gas harvesting bonus.\n- **Prospect**: covert-ops cloak, so it can reach wormhole gas sites safely.\n- Train **Gas Cloud Harvesting** to fit more and better harvesters.\n- The full comparison is in the project doc linked under Sources.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/f91efe9d-e572-887e-86d7-bd16b822b69d"
+      },
+      {
+        "label": "Project doc",
+        "url": "claude/gas-huffers-2026-10-20.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-20",
+    "updated": "2026-10-21"
+  },
+  {
+    "id": "reactions-locations",
+    "title": "Reactions locations",
+    "category": "industry",
+    "tags": [
+      "reactions",
+      "industry",
+      "tatara",
+      "athanor",
+      "low-sec",
+      "null-sec"
+    ],
+    "summary": "Where you can run reactions",
+    "body": "## Key points\n- Reactions need a **Refinery** (Athanor or Tatara) with a **reactor service module**.\n- **Only in low-sec, null-sec or wormhole space**, not high-sec.\n- Requires the **Reactions** skill and reaction formulas.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/931e7684-6021-848f-aaeb-ef8cf019712e"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-19",
+    "updated": "2026-10-19"
+  },
+  {
+    "id": "running-sites-from-screenshot-paladin",
+    "title": "Running sites from screenshot (Paladin)",
+    "category": "combat-sites",
+    "tags": [
+      "paladin",
+      "marauder",
+      "guristas",
+      "drones",
+      "venture",
+      "gas"
+    ],
+    "summary": "Can the battleship fit clear Guristas/Drone sites; Lancer implant; Venture gas fit with and without MWD",
+    "body": "## Key points\n- Fit review of a battleship for **Guristas and Rogue Drone** sites.\n- Covers the **Lancer** implant question.\n- Also has a **Venture gas fit**, with and without a microwarpdrive.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/9f65fc56-9d41-486b-ba1e-1100705e89c7"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-18",
+    "updated": "2026-10-18"
+  },
+  {
+    "id": "marauders-list",
+    "title": "Marauders list",
+    "category": "ships-weapons",
+    "tags": [
+      "marauder",
+      "golem",
+      "kronos",
+      "paladin",
+      "vargur",
+      "battleship"
+    ],
+    "summary": "Golem, Kronos, Paladin, Vargur; ~3-6 months training estimate",
+    "body": "## Key points\n| Marauder | Race | Weapons |\n|---|---|---|\n| Golem | Caldari | Missiles (cruise / torpedo) |\n| Kronos | Gallente | Hybrid turrets |\n| Paladin | Amarr | Lasers |\n| Vargur | Minmatar | Projectiles |\n\n- All can fit the **Bastion Module**: huge tank and extra range, but no moving while it's active.\n- Training estimate from the chat: **about 3–6 months**, depending on your starting skills.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/fa5a63ce-adef-4f9b-b0f8-dd3435b9dc8c"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-17",
+    "updated": "2026-10-17"
+  },
+  {
+    "id": "isk-farming-strategy",
+    "title": "ISK farming strategy",
+    "category": "strategy",
+    "tags": [
+      "isk",
+      "income",
+      "strategy"
+    ],
+    "summary": "Ways to make ISK and how they compare",
+    "body": "## Options to compare\n- **Mining / gas**: low risk in high-sec, scales with ships and boosts.\n- **Exploration**: data and relic sites, wormhole gas.\n- **Missions / anomalies / signatures**: combat income plus loot.\n- **Trading / hauling**: needs ISK to start, low risk, takes market time.\n- Judge them by **ISK per hour, risk, and how active you have to be**.",
+    "status": "to-verify",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Claude chat",
+        "url": "https://claude.ai/chat/1716892c-8465-8ca1-a5aa-922dd105efbb"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-17",
+    "updated": "2026-10-17"
+  },
+  {
+    "id": "pacifier-scout-fit",
+    "title": "Pacifier scout fit",
+    "category": "ship-fits",
+    "tags": [
+      "pacifier",
+      "concord",
+      "scout",
+      "covert ops"
+    ],
+    "summary": "",
+    "body": "The full fit is in the project doc linked under Sources. Copy the important parts in here so they're searchable.",
+    "status": "stub",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Project doc",
+        "url": "claude/pacifier-scout-fit-2026-11-01.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-11-01",
+    "updated": "2026-11-01"
+  },
+  {
+    "id": "trade-run-1-ledger",
+    "title": "Trade run 1 ledger",
+    "category": "market-trading",
+    "tags": [
+      "trading",
+      "ledger",
+      "onnamon"
+    ],
+    "summary": "",
+    "body": "The full ledger is in the project doc linked under Sources. Copy the important parts in here so they're searchable.",
+    "status": "stub",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Project doc",
+        "url": "claude/trade-run-1-ledger.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "",
+    "updated": ""
+  },
+  {
+    "id": "mackinaw-verified-data",
+    "title": "Mackinaw verified data",
+    "category": "ship-fits",
+    "tags": [
+      "mackinaw",
+      "exhumer",
+      "ice",
+      "mining"
+    ],
+    "summary": "",
+    "body": "The full verified stats is in the project doc linked under Sources. Copy the important parts in here so they're searchable.",
+    "status": "stub",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Project doc",
+        "url": "claude/mackinaw-verified-data.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "",
+    "updated": ""
+  },
+  {
+    "id": "skill-snapshot",
+    "title": "Skill snapshot",
+    "category": "skills-training",
+    "tags": [
+      "skills",
+      "character"
+    ],
+    "summary": "",
+    "body": "The full skill list is in the project doc linked under Sources. Copy the important parts in here so they're searchable.",
+    "status": "stub",
+    "pinned": false,
+    "links": [
+      {
+        "label": "Project doc",
+        "url": "claude/skill-snapshot-2026-10-16.md"
+      }
+    ],
+    "relatedItems": [],
+    "created": "2026-10-16",
+    "updated": "2026-10-16"
+  }
+]

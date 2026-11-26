@@ -1,0 +1,71 @@
+import {
+  Atom,
+  BookOpen,
+  Box,
+  Circle,
+  Cloud,
+  Coins,
+  Compass,
+  Crosshair,
+  Factory,
+  Flag,
+  Flame,
+  Gem,
+  GraduationCap,
+  LayoutGrid,
+  Lightbulb,
+  Map as MapIcon,
+  Orbit,
+  Palette,
+  Pickaxe,
+  Rocket,
+  Satellite,
+  Shield,
+  Star,
+  Swords,
+  Telescope,
+  TrendingUp,
+  Users,
+  Wrench,
+  Zap,
+  type LucideIcon,
+} from 'lucide-react';
+
+const icons: Record<string, LucideIcon> = {
+  pickaxe: Pickaxe,
+  cloud: Cloud,
+  wrench: Wrench,
+  rocket: Rocket,
+  crosshair: Crosshair,
+  compass: Compass,
+  swords: Swords,
+  'trending-up': TrendingUp,
+  factory: Factory,
+  'graduation-cap': GraduationCap,
+  flag: Flag,
+  lightbulb: Lightbulb,
+  'layout-grid': LayoutGrid,
+  palette: Palette,
+  shield: Shield,
+  zap: Zap,
+  star: Star,
+  map: MapIcon,
+  box: Box,
+  coins: Coins,
+  book: BookOpen,
+  users: Users,
+  flame: Flame,
+  gem: Gem,
+  satellite: Satellite,
+  telescope: Telescope,
+  atom: Atom,
+  orbit: Orbit,
+};
+
+/** Icon names a category can use (for the picker in Settings). */
+export const categoryIconNames = Object.keys(icons);
+
+export function CategoryIcon({ name, size = 20 }: { name: string; size?: number }) {
+  const Icon = icons[name] ?? Circle;
+  return <Icon size={size} strokeWidth={1.8} aria-hidden="true" />;
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "mining",
+    "name": "Mining",
+    "icon": "pickaxe",
+    "color": "#d4a24c",
+    "order": 1,
+    "description": "Ores, moon mining, ice, Mercoxit and mining ships"
+  },
+  {
+    "id": "gas",
+    "name": "Gas",
+    "icon": "cloud",
+    "color": "#6fcfb4",
+    "order": 2,
+    "description": "Gas sites, huffing ships and gas values"
+  },
+  {
+    "id": "ship-fits",
+    "name": "Ship fits",
+    "icon": "wrench",
+    "color": "#4fc3f7",
+    "order": 3,
+    "description": "Saved fits and fit reviews"
+  },
+  {
+    "id": "ships-weapons",
+    "name": "Ships & weapons",
+    "icon": "rocket",
+    "color": "#e57373",
+    "order": 4,
+    "description": "Hulls, weapon systems, ranges and ammo"
+  },
+  {
+    "id": "combat-sites",
+    "name": "Combat sites",
+    "icon": "crosshair",
+    "color": "#ef8354",
+    "order": 5,
+    "description": "Anomalies, signatures, NPC damage types"
+  },
+  {
+    "id": "exploration-travel",
+    "name": "Exploration & travel",
+    "icon": "compass",
+    "color": "#9fa8ff",
+    "order": 6,
+    "description": "Wormholes, filaments and getting around"
+  },
+  {
+    "id": "pvp-mechanics",
+    "name": "PvP & mechanics",
+    "icon": "swords",
+    "color": "#f06292",
+    "order": 7,
+    "description": "Timers, bubbles, structures and game mechanics"
+  },
+  {
+    "id": "market-trading",
+    "name": "Market & trading",
+    "icon": "trending-up",
+    "color": "#81c784",
+    "order": 8,
+    "description": "Trade routes, prices and item values"
+  },
+  {
+    "id": "industry",
+    "name": "Industry",
+    "icon": "factory",
+    "color": "#b0bec5",
+    "order": 9,
+    "description": "Manufacturing, reactions and reprocessing"
+  },
+  {
+    "id": "skills-training",
+    "name": "Skills & training",
+    "icon": "graduation-cap",
+    "color": "#ba68c8",
+    "order": 10,
+    "description": "Skill plans, implants and boosters"
+  },
+  {
+    "id": "standings-missions",
+    "name": "Standings & missions",
+    "icon": "flag",
+    "color": "#ffb74d",
+    "order": 11,
+    "description": "Agents, standings and mission rewards"
+  },
+  {
+    "id": "strategy",
+    "name": "Strategy",
+    "icon": "lightbulb",
+    "color": "#e6d36a",
+    "order": 12,
+    "description": "ISK making and long-term plans"
+  },
+  {
+    "id": "tools-apps",
+    "name": "Tools & apps",
+    "icon": "layout-grid",
+    "color": "#64b5f6",
+    "order": 13,
+    "description": "Third-party sites and utilities"
+  },
+  {
+    "id": "cosmetics-media",
+    "name": "Cosmetics & media",
+    "icon": "palette",
+    "color": "#f48fb1",
+    "order": 15,
+    "description": "SKINs, personalization and images"
+  }
+]

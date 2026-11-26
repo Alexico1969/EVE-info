@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+data/cache/
+data/backups/
+# Game data is rebuilt from CCP's SDE with `npm run import-sde`
+data/sde/
+*.tmp
+*.log
+.claude/settings.local.json
