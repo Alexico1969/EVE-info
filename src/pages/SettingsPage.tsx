@@ -1,5 +1,6 @@
-import { useRef, useState, type CSSProperties } from 'react';
-import { ArrowDown, ArrowUp, Download, Plus, Save, Trash2, Upload, X } from 'lucide-react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { ArrowDown, ArrowUp, Download, FolderOpen, Plus, RotateCcw, Save, Trash2, Upload, X } from 'lucide-react';
+import { dataApi, type AppInfo } from '../lib/dataApi';
 import { CategoryIcon, categoryIconNames } from '../components/CategoryIcon';
 import { useData } from '../lib/store';
 import { useGame } from '../lib/game';
@@ -15,10 +16,11 @@ export function SettingsPage() {
     <div className="settings">
       <h1 style={{ marginBottom: 6 }}>Settings</h1>
       <p className="faint" style={{ marginTop: 0 }}>
-        Everything here is saved to files in this app's data folder.
+        Everything here is saved to files in the app's data folder.
       </p>
       <CategoryManager />
       <DataSection />
+      {dataApi.appInfo && <DataFolderSection />}
       <GameDataSection />
       <ShortcutsSection />
     </div>
@@ -271,8 +273,8 @@ function DataSection() {
       </div>
       <div className="panel settings-panel">
         <p style={{ marginTop: 0 }}>
-          <strong>{entries.length}</strong> entries · <strong>{categories.length}</strong> categories · stored in <code>data/</code>. Every save keeps a
-          backup of the previous version in <code>data/backups/</code> (last 30).
+          <strong>{entries.length}</strong> entries · <strong>{categories.length}</strong> categories. Every save keeps a backup of the previous version
+          in the data folder's <code>backups</code> folder (last 30).
         </p>
         <div className="entry-actions" style={{ marginLeft: 0 }}>
           <button type="button" className="btn btn-primary" onClick={exportAll}>
@@ -349,6 +351,78 @@ function DataSection() {
           </div>
         </div>
       )}
+    </section>
+  );
+}
+
+// ---------------- Data folder (desktop app) ----------------
+
+function DataFolderSection() {
+  const [info, setInfo] = useState<AppInfo | null>(null);
+  const [pendingRestart, setPendingRestart] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    dataApi.appInfo?.().then(setInfo).catch((e) => setError(String(e)));
+  }, []);
+
+  const choose = async () => {
+    setError(null);
+    try {
+      const r = await dataApi.chooseDataDir!();
+      if (r.changed) setPendingRestart(r.copied ? `Your data was copied to ${r.dir}.` : `${r.dir} already had EVE Info data; it will be used as it is.`);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+    }
+  };
+  const reset = async () => {
+    const r = await dataApi.resetDataDir!();
+    if (r.changed) setPendingRestart('The app will go back to its default data folder.');
+  };
+
+  return (
+    <section className="section">
+      <div className="section-head">
+        <h2>Data folder</h2>
+        {info && <span className="meta">EVE Info {info.version}</span>}
+      </div>
+      <div className="panel settings-panel">
+        {info ? (
+          <>
+            <p style={{ marginTop: 0 }}>
+              Your notes, categories and tiles are stored in
+              <br />
+              <code>{info.dataDir}</code>
+              {info.isDefaultDataDir && <span className="faint"> (default)</span>}
+            </p>
+            <p className="faint" style={{ fontSize: '0.88rem' }}>
+              Pick another folder to keep your data somewhere else, for example a synced folder. An empty folder gets a copy of your current data; a
+              folder that already has EVE Info data is used as it is.
+            </p>
+            <div className="entry-actions" style={{ marginLeft: 0 }}>
+              <button type="button" className="btn" onClick={choose}>
+                <FolderOpen size={16} /> Choose folder…
+              </button>
+              {!info.isDefaultDataDir && (
+                <button type="button" className="btn" onClick={reset}>
+                  Use default folder
+                </button>
+              )}
+            </div>
+          </>
+        ) : (
+          <p style={{ margin: 0 }}>Loading…</p>
+        )}
+        {error && <div className="error-box" style={{ marginTop: 12, marginBottom: 0 }}>{error}</div>}
+        {pendingRestart && (
+          <div className="ok-box" style={{ marginTop: 12, display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+            <span>{pendingRestart} Restart to switch.</span>
+            <button type="button" className="btn btn-primary push-right" onClick={() => dataApi.relaunch?.()}>
+              <RotateCcw size={16} /> Restart now
+            </button>
+          </div>
+        )}
+      </div>
     </section>
   );
 }

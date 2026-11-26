@@ -126,7 +126,7 @@ EVE info/
 3. **Search:** MiniSearch index, `Ctrl+K` palette, search results page with filters.
 4. **Game data:** SDE import, item pages, ESI and Fuzzwork prices with caching, images, related-item links.
 5. **Polish:** settings, export and import, recently viewed, keyboard shortcuts, git init.
-6. **Desktop app:**
+6. **Desktop app (built 2026-11-26).** `npm run dist` → `release/EVE Info Setup 0.1.0.exe` (~80 MB). The game data and a starter copy of the notes ship inside it. `npm run app` runs the desktop window without installing, and `npm run electron:dev` runs it with live reload. If `npm run dist` fails on "Cannot create symbolic link", copy the extracted folder under `%LOCALAPPDATA%\electron-builder\Cache\winCodeSign\` to `winCodeSign-2.6.0`. The original plan for this phase:
    - Wrap the app in Electron and move the data and price logic into the main process.
    - Add an app icon and remember the window size and position.
    - Build the installer with electron-builder, which adds the desktop and Start-menu shortcuts.

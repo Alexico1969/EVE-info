@@ -1,32 +1,75 @@
 {
   "name": "eve-info",
+  "productName": "EVE Info",
+  "description": "Personal EVE Online lookup: notes, fits, game items, systems and Jita prices",
+  "author": "EVE Info",
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "main": "dist-electron/main.cjs",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "seed": "node scripts/seed-from-csv.mjs",
-    "import-sde": "node scripts/import-sde.mjs"
+    "import-sde": "node scripts/import-sde.mjs",
+    "build:electron": "node scripts/build-electron.mjs",
+    "electron:dev": "node scripts/electron-dev.mjs",
+    "app": "npm run build && npm run build:electron && electron .",
+    "icon": "electron scripts/make-icon.cjs",
+    "dist": "npm run build && npm run build:electron && electron-builder --win"
   },
-  "dependencies": {
+  "devDependencies": {
     "@fontsource/inter": "^5.1.0",
     "@fontsource/rajdhani": "^5.1.0",
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.21.5",
     "lucide-react": "^0.460.0",
     "minisearch": "^7.2.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-markdown": "^9.1.0",
     "react-router-dom": "^6.28.0",
-    "remark-gfm": "^4.0.1"
-  },
-  "devDependencies": {
-    "@types/node": "^22.20.7",
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.4",
+    "remark-gfm": "^4.0.1",
     "typescript": "^5.6.3",
     "vite": "^5.4.11"
+  },
+  "build": {
+    "appId": "local.eveinfo.desktop",
+    "productName": "EVE Info",
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**",
+      "dist-electron/**",
+      "package.json"
+    ],
+    "extraResources": [
+      { "from": "data/sde", "to": "sde", "filter": ["*.json"] },
+      { "from": "data/entries.json", "to": "seed/entries.json" },
+      { "from": "data/categories.json", "to": "seed/categories.json" },
+      { "from": "data/quicklinks.json", "to": "seed/quicklinks.json" }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "EVE Info",
+      "uninstallDisplayName": "EVE Info"
+    }
   }
 }

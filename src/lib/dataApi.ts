@@ -27,6 +27,21 @@ export interface DataApi {
   itemDetail(id: number): Promise<ItemDetail>;
   /** Jita prices, cached for 30 minutes by the back end. */
   prices(ids: number[], fresh?: boolean): Promise<Record<number, Price>>;
+
+  // Desktop app only (undefined in the browser dev version):
+  appInfo?(): Promise<AppInfo>;
+  /** Pick a new data folder; takes effect after a restart. */
+  chooseDataDir?(): Promise<{ changed: boolean; dir?: string; copied?: boolean }>;
+  resetDataDir?(): Promise<{ changed: boolean }>;
+  relaunch?(): Promise<void>;
+}
+
+export interface AppInfo {
+  version: string;
+  dataDir: string;
+  defaultDataDir: string;
+  isDefaultDataDir: boolean;
+  gameDataDir: string;
 }
 
 async function call<T>(method: string, path: string, body?: unknown): Promise<T> {
