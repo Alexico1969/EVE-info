@@ -4,6 +4,8 @@ import { Home, Plus, Settings } from 'lucide-react';
 import { SearchBox } from './SearchBox';
 import { CommandPalette } from './CommandPalette';
 import { ShortcutsHelp } from './ShortcutsHelp';
+import { QuickLinks } from './QuickLinks';
+import { CategoryNav, SideSlotProvider } from './SideNav';
 import { Starfield } from './Starfield';
 import { useData } from '../lib/store';
 
@@ -15,6 +17,8 @@ export function Layout() {
 
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [helpOpen, setHelpOpen] = useState(false);
+  const [slotEl, setSlotEl] = useState<HTMLDivElement | null>(null);
+  const [slotClaims, setSlotClaims] = useState(0);
 
   // Global shortcuts (see ShortcutsHelp for the list).
   useEffect(() => {
@@ -95,7 +99,25 @@ export function Layout() {
         ) : loading ? (
           <div className="empty">Loading…</div>
         ) : (
-          <Outlet />
+          // Same frame on every page: menu on the left, tiles on top, Dotlan panel on the right.
+          <SideSlotProvider el={slotEl} onClaims={setSlotClaims}>
+            <div className="shell">
+              <aside className="shell-side">
+                <div ref={setSlotEl} className="side-slot" />
+                {slotClaims === 0 && <CategoryNav />}
+              </aside>
+              <div className="shell-top">
+                <QuickLinks group="top" />
+              </div>
+              <div className="shell-main">
+                <Outlet />
+              </div>
+              <aside className="dotlan-panel" aria-label="Dotlan locations">
+                <h3 className="panel-title">Dotlan locations</h3>
+                <QuickLinks group="dotlan" kind="dotlan" layout="grid" columns={3} minTiles={12} />
+              </aside>
+            </div>
+          </SideSlotProvider>
         )}
       </main>
       {paletteOpen && !loading && !error && <CommandPalette onClose={() => setPaletteOpen(false)} />}

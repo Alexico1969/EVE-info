@@ -6,6 +6,7 @@ import { EntryCard } from '../components/EntryCard';
 import { byTitle, byUpdatedDesc } from '../lib/data';
 import { useData } from '../lib/store';
 import { NotFoundPage } from './NotFoundPage';
+import { BackButton } from '../components/BackButton';
 
 type Sort = 'updated' | 'title';
 
@@ -28,6 +29,7 @@ export function CategoryPage() {
 
   return (
     <>
+      <BackButton />
       <div className="crumbs">
         <Link to="/">Home</Link> / <span>{cat.name}</span>
       </div>

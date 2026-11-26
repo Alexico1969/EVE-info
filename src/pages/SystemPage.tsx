@@ -6,6 +6,7 @@ import { useData } from '../lib/store';
 import { SecBadge } from '../components/GameRows';
 import { EntryCard } from '../components/EntryCard';
 import { useRecordView } from '../lib/recent';
+import { BackButton } from '../components/BackButton';
 
 export function SystemPage() {
   const { id = '' } = useParams();
@@ -37,6 +38,7 @@ export function SystemPage() {
 
   return (
     <article>
+      <BackButton />
       <div className="crumbs">
         <Link to="/">Home</Link> / <span>{sys.region}</span> / <span>{sys.constellation}</span>
       </div>

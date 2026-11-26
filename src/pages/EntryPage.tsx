@@ -10,6 +10,7 @@ import { ItemRow } from '../components/GameRows';
 import { itemsForEntry, useGame, usePrices } from '../lib/game';
 import type { Entry } from '../lib/types';
 import { useRecordView } from '../lib/recent';
+import { BackButton } from '../components/BackButton';
 
 /** Items linked from this note (explicitly, or via a tag that is an item name), with Jita prices. */
 function RelatedItems({ entry }: { entry: Entry }) {
@@ -57,6 +58,7 @@ export function EntryPage() {
 
   return (
     <article>
+      <BackButton fallback={cat ? `/category/${cat.id}` : '/'} />
       <div className="crumbs">
         <Link to="/">Home</Link> /{' '}
         {cat ? <Link to={`/category/${cat.id}`}>{cat.name}</Link> : <span>Uncategorized</span>}

@@ -5,7 +5,7 @@ import { ItemRow, SystemRow } from '../components/GameRows';
 import { useGame, usePrices } from '../lib/game';
 import { SearchBox } from '../components/SearchBox';
 import { CategoryIcon } from '../components/CategoryIcon';
-import { QuickLinks } from '../components/QuickLinks';
+import { SideSlot } from '../components/SideNav';
 import { EntryCard } from '../components/EntryCard';
 import { byUpdatedDesc } from '../lib/data';
 import { useSearchIndex } from '../lib/search';
@@ -25,13 +25,9 @@ export function SearchPage() {
   const status = params.get('status'); // e.g. ?status=stub from the home banner
   const [catFilter, setCatFilter] = useState<string | null>(null);
 
-  // With a query: best matches first. With only a status filter: newest first.
+  // With a query: best matches first. Without one: all notes, newest first.
   const results = useMemo<{ entry: Entry; terms?: string[] }[]>(() => {
-    let list = q.trim()
-      ? index.search(q)
-      : status
-        ? entries.slice().sort(byUpdatedDesc).map((entry) => ({ entry }))
-        : [];
+    let list = q.trim() ? index.search(q) : entries.slice().sort(byUpdatedDesc).map((entry) => ({ entry }));
     if (status) list = list.filter((h) => h.entry.status === status);
     return list;
   }, [q, status, entries, index]);
@@ -49,6 +45,7 @@ export function SearchPage() {
   const showSystems = !catFilter || catFilter === SYSTEMS;
   const shown = catFilter && !isGameFilter ? results.filter((h) => h.entry.category === catFilter) : results;
   const catsInResults = categories.filter((c) => results.some((h) => h.entry.category === c.id));
+  const hasResults = results.length > 0 || itemHits.length > 0 || systemHits.length > 0;
 
   return (
     <>
@@ -66,45 +63,29 @@ export function SearchPage() {
         />
       </div>
 
-      <div className="search-top">
-        <div className="search-top-left">
-          {status && (
-            <>
-              <span className="chip badge-verify">Showing: {statusLabels[status] ?? status}</span>
-              <button
-                className="chip off"
-                onClick={() => {
-                  const next = new URLSearchParams(params);
-                  next.delete('status');
-                  setParams(next, { replace: true });
-                }}
-              >
-                Clear
-              </button>
-            </>
-          )}
+      {status && (
+        <div className="toolbar">
+          <span className="chip badge-verify">Showing: {statusLabels[status] ?? status}</span>
+          <button
+            className="chip off"
+            onClick={() => {
+              const next = new URLSearchParams(params);
+              next.delete('status');
+              setParams(next, { replace: true });
+            }}
+          >
+            Clear
+          </button>
         </div>
-        <QuickLinks group="top" />
-      </div>
+      )}
 
-      <div className="search-layout">
-        <aside className="dotlan-panel" aria-label="Dotlan locations">
-          <h3 className="panel-title">Dotlan locations</h3>
-          <QuickLinks group="dotlan" kind="dotlan" layout="grid" columns={3} minTiles={12} />
-        </aside>
-
-        {!q.trim() && !status ? (
-          <div className="search-main">
-            <div className="empty">Type to search your notes, game items and solar systems.</div>
-          </div>
-        ) : !results.length && !itemHits.length && !systemHits.length ? (
-          <div className="search-main">
-            <div className="empty">
-              {gameStatus === 'loading' && q.trim() ? 'Searching…' : `Nothing found${q ? ` for “${q}”` : ''}.`}
-            </div>
-          </div>
-        ) : (
-          <>
+      {!hasResults ? (
+        <div className="empty">
+          {gameStatus === 'loading' && q.trim() ? 'Searching…' : `Nothing found${q ? ` for “${q}”` : ''}.`}
+        </div>
+      ) : (
+        <>
+          <SideSlot active>
           <nav className="filter-side" aria-label="Filter results">
             <button className={`side-item ${catFilter ? '' : 'active'}`} onClick={() => setCatFilter(null)}>
               <span className="side-icon">
@@ -150,7 +131,8 @@ export function SearchPage() {
               </button>
             ))}
           </nav>
-          <div className="search-main">
+          </SideSlot>
+          <div>
             {showNotes && shown.length > 0 && (
               <section>
                 <div className="results-meta">
@@ -184,9 +166,8 @@ export function SearchPage() {
               </section>
             )}
           </div>
-          </>
-        )}
-      </div>
+        </>
+      )}
     </>
   );
 }

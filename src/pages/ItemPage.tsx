@@ -6,6 +6,7 @@ import { itemImage, notesMentioning, useGame } from '../lib/game';
 import { useData } from '../lib/store';
 import type { ItemDetail } from '../lib/types';
 import { useRecordView } from '../lib/recent';
+import { BackButton } from '../components/BackButton';
 import { PriceBox } from '../components/PriceBox';
 import { EntryCard } from '../components/EntryCard';
 
@@ -41,7 +42,14 @@ export function ItemPage() {
     };
   }, [typeId]);
 
-  if (error) return <div className="error-box">{error === 'Unknown item' ? 'No item with that id.' : error}</div>;
+  if (error) {
+    return (
+      <>
+        <BackButton />
+        <div className="error-box">{error === 'Unknown item' ? 'No item with that id.' : error}</div>
+      </>
+    );
+  }
   if (!item) return <div className="empty">Loading item…</div>;
 
   const notes = notesMentioning(entries, item.name, item.id);
@@ -56,6 +64,7 @@ export function ItemPage() {
 
   return (
     <article className="item-page">
+      <BackButton />
       <div className="crumbs">
         <Link to="/">Home</Link> / <span>{item.category}</span> / <span>{item.group}</span>
       </div>
